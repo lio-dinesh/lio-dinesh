@@ -9,7 +9,7 @@
         {
           "id": "monkeytype",
           "label": "MONKEYTYPE",
-          "totalActivity": 289,
+          "totalActivity": 329,
           "activeDays": 19,
           "observedDays": 24,
           "availableDays": 24,
@@ -26,7 +26,7 @@
             },
             {
               "label": "TESTS DONE",
-              "value": "2301"
+              "value": "2341"
             },
             {
               "label": "TYPING TIME",
