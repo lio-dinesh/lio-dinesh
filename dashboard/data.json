@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "owner": "Dinesh G",
-  "generatedAt": "2026-11-29T10:43:00.041Z",
-  "generatedAtIST": "29 Nov 2026, 4:13:00 pm",
+  "generatedAt": "2026-11-29T18:54:41.351Z",
+  "generatedAtIST": "30 Nov 2026, 12:24:41 am",
   "timezone": "Asia/Kolkata",
-  "activityDate": "2026-11-29",
+  "activityDate": "2026-11-30",
   "refreshIntervalSeconds": 300,
   "platforms": [
     {
@@ -15,7 +15,7 @@
       "status": "PUBLIC PROFILE",
       "currentStreak": 3,
       "longestStreak": 25,
-      "activeDays": 64,
+      "activeDays": 63,
       "lastActiveDate": "2026-11-28",
       "activityAvailable": true,
       "note": "Official current and maximum streak from public profile",
@@ -38,10 +38,6 @@
         }
       ],
       "dailyActivity": [
-        {
-          "date": "2026-08-31",
-          "count": 12
-        },
         {
           "date": "2026-09-01",
           "count": 0
@@ -401,6 +397,10 @@
         {
           "date": "2026-11-29",
           "count": 0
+        },
+        {
+          "date": "2026-11-30",
+          "count": 0
         }
       ]
     },
@@ -435,10 +435,6 @@
         }
       ],
       "dailyActivity": [
-        {
-          "date": "2026-08-31",
-          "count": 0
-        },
         {
           "date": "2026-09-01",
           "count": 0
@@ -798,6 +794,10 @@
         {
           "date": "2026-11-29",
           "count": 0
+        },
+        {
+          "date": "2026-11-30",
+          "count": 0
         }
       ]
     },
@@ -809,7 +809,7 @@
       "status": "PUBLIC HEATMAP",
       "currentStreak": 0,
       "longestStreak": 14,
-      "activeDays": 28,
+      "activeDays": 27,
       "lastActiveDate": "2026-11-04",
       "activityAvailable": true,
       "note": "Heatmap-derived submission streak; CodeChef streak freezes may not be reflected",
@@ -832,10 +832,6 @@
         }
       ],
       "dailyActivity": [
-        {
-          "date": "2026-08-31",
-          "count": 1
-        },
         {
           "date": "2026-09-01",
           "count": 0
@@ -1195,6 +1191,10 @@
         {
           "date": "2026-11-29",
           "count": 0
+        },
+        {
+          "date": "2026-11-30",
+          "count": 0
         }
       ]
     },
@@ -1204,7 +1204,7 @@
       "handle": "lio-dinesh",
       "url": "https://github.com/lio-dinesh",
       "status": "GITHUB GRAPHQL",
-      "currentStreak": 18,
+      "currentStreak": 0,
       "longestStreak": 18,
       "activeDays": 52,
       "lastActiveDate": "2026-11-28",
@@ -1229,10 +1229,6 @@
         }
       ],
       "dailyActivity": [
-        {
-          "date": "2026-08-31",
-          "count": 0
-        },
         {
           "date": "2026-09-01",
           "count": 0
@@ -1591,6 +1587,10 @@
         },
         {
           "date": "2026-11-29",
+          "count": 0
+        },
+        {
+          "date": "2026-11-30",
           "count": 0
         }
       ]
