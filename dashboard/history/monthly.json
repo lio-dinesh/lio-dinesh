@@ -130,11 +130,11 @@
         {
           "id": "monkeytype",
           "label": "MONKEYTYPE",
-          "totalActivity": 0,
-          "activeDays": 0,
+          "totalActivity": 10,
+          "activeDays": 1,
           "observedDays": 1,
           "availableDays": 1,
-          "latestCurrentStreak": 1,
+          "latestCurrentStreak": 2,
           "latestLongestStreak": 25,
           "latestMetrics": [
             {
@@ -147,20 +147,20 @@
             },
             {
               "label": "TESTS DONE",
-              "value": "2352"
+              "value": "2362"
             },
             {
               "label": "TYPING TIME",
               "value": "23h"
             }
           ],
-          "lastActivityDate": null
+          "lastActivityDate": "2026-12-01"
         },
         {
           "id": "leetcode",
           "label": "LEETCODE",
-          "totalActivity": 0,
-          "activeDays": 0,
+          "totalActivity": 6,
+          "activeDays": 1,
           "observedDays": 1,
           "availableDays": 1,
           "latestCurrentStreak": 15,
@@ -168,7 +168,7 @@
           "latestMetrics": [
             {
               "label": "SOLVED",
-              "value": "79"
+              "value": "80"
             },
             {
               "label": "EASY",
@@ -176,14 +176,14 @@
             },
             {
               "label": "MEDIUM",
-              "value": "36"
+              "value": "37"
             },
             {
               "label": "HARD",
               "value": "17"
             }
           ],
-          "lastActivityDate": null
+          "lastActivityDate": "2026-12-01"
         },
         {
           "id": "codechef",
@@ -217,20 +217,20 @@
         {
           "id": "github",
           "label": "GITHUB",
-          "totalActivity": 0,
-          "activeDays": 0,
+          "totalActivity": 18,
+          "activeDays": 1,
           "observedDays": 1,
           "availableDays": 1,
-          "latestCurrentStreak": 1,
+          "latestCurrentStreak": 2,
           "latestLongestStreak": 18,
           "latestMetrics": [
             {
               "label": "CONTRIBUTIONS · 12M",
-              "value": "917"
+              "value": "935"
             },
             {
               "label": "ACTIVE DAYS · 13W",
-              "value": "53"
+              "value": "54"
             },
             {
               "label": "PEAK DAY · 13W",
@@ -241,7 +241,7 @@
               "value": "15.8"
             }
           ],
-          "lastActivityDate": null
+          "lastActivityDate": "2026-12-01"
         }
       ]
     }
