@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "owner": "Dinesh G",
-  "generatedAt": "2026-12-01T11:32:16.556Z",
-  "generatedAtIST": "1 Dec 2026, 5:02:16 pm",
+  "generatedAt": "2026-12-02T09:21:46.850Z",
+  "generatedAtIST": "2 Dec 2026, 2:51:46 pm",
   "timezone": "Asia/Kolkata",
-  "activityDate": "2026-12-01",
+  "activityDate": "2026-12-02",
   "refreshIntervalSeconds": 300,
   "platforms": [
     {
@@ -13,10 +13,10 @@
       "handle": "lio_dinesh",
       "url": "https://monkeytype.com/profile/lio_dinesh",
       "status": "PUBLIC PROFILE",
-      "currentStreak": 2,
+      "currentStreak": 3,
       "longestStreak": 25,
       "activeDays": 65,
-      "lastActiveDate": "2026-12-01",
+      "lastActiveDate": "2026-12-02",
       "activityAvailable": true,
       "note": "Official current and maximum streak from public profile",
       "metrics": [
@@ -30,7 +30,7 @@
         },
         {
           "label": "TESTS DONE",
-          "value": "2362"
+          "value": "2438"
         },
         {
           "label": "TYPING TIME",
@@ -38,10 +38,6 @@
         }
       ],
       "dailyActivity": [
-        {
-          "date": "2026-09-02",
-          "count": 5
-        },
         {
           "date": "2026-09-03",
           "count": 0
@@ -400,7 +396,11 @@
         },
         {
           "date": "2026-12-01",
-          "count": 10
+          "count": 27
+        },
+        {
+          "date": "2026-12-02",
+          "count": 59
         }
       ]
     },
@@ -435,10 +435,6 @@
         }
       ],
       "dailyActivity": [
-        {
-          "date": "2026-09-02",
-          "count": 0
-        },
         {
           "date": "2026-09-03",
           "count": 0
@@ -798,6 +794,10 @@
         {
           "date": "2026-12-01",
           "count": 6
+        },
+        {
+          "date": "2026-12-02",
+          "count": 0
         }
       ]
     },
@@ -832,10 +832,6 @@
         }
       ],
       "dailyActivity": [
-        {
-          "date": "2026-09-02",
-          "count": 0
-        },
         {
           "date": "2026-09-03",
           "count": 0
@@ -1195,6 +1191,10 @@
         {
           "date": "2026-12-01",
           "count": 0
+        },
+        {
+          "date": "2026-12-02",
+          "count": 0
         }
       ]
     },
@@ -1229,10 +1229,6 @@
         }
       ],
       "dailyActivity": [
-        {
-          "date": "2026-09-02",
-          "count": 0
-        },
         {
           "date": "2026-09-03",
           "count": 0
@@ -1592,6 +1588,10 @@
         {
           "date": "2026-12-01",
           "count": 18
+        },
+        {
+          "date": "2026-12-02",
+          "count": 0
         }
       ]
     }

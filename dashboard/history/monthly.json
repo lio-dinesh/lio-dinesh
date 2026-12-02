@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Asia/Kolkata",
-  "generatedFor": "2026-12-01",
+  "generatedFor": "2026-12-02",
   "months": [
     {
       "month": "2026-11",
@@ -130,11 +130,11 @@
         {
           "id": "monkeytype",
           "label": "MONKEYTYPE",
-          "totalActivity": 10,
-          "activeDays": 1,
-          "observedDays": 1,
-          "availableDays": 1,
-          "latestCurrentStreak": 2,
+          "totalActivity": 69,
+          "activeDays": 2,
+          "observedDays": 2,
+          "availableDays": 2,
+          "latestCurrentStreak": 3,
           "latestLongestStreak": 25,
           "latestMetrics": [
             {
@@ -147,22 +147,22 @@
             },
             {
               "label": "TESTS DONE",
-              "value": "2362"
+              "value": "2438"
             },
             {
               "label": "TYPING TIME",
               "value": "23h"
             }
           ],
-          "lastActivityDate": "2026-12-01"
+          "lastActivityDate": "2026-12-02"
         },
         {
           "id": "leetcode",
           "label": "LEETCODE",
           "totalActivity": 6,
           "activeDays": 1,
-          "observedDays": 1,
-          "availableDays": 1,
+          "observedDays": 2,
+          "availableDays": 2,
           "latestCurrentStreak": 15,
           "latestLongestStreak": 15,
           "latestMetrics": [
@@ -190,8 +190,8 @@
           "label": "CODECHEF",
           "totalActivity": 0,
           "activeDays": 0,
-          "observedDays": 1,
-          "availableDays": 1,
+          "observedDays": 2,
+          "availableDays": 2,
           "latestCurrentStreak": 0,
           "latestLongestStreak": 14,
           "latestMetrics": [
@@ -219,8 +219,8 @@
           "label": "GITHUB",
           "totalActivity": 18,
           "activeDays": 1,
-          "observedDays": 1,
-          "availableDays": 1,
+          "observedDays": 2,
+          "availableDays": 2,
           "latestCurrentStreak": 2,
           "latestLongestStreak": 18,
           "latestMetrics": [
