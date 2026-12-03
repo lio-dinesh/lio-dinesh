@@ -1,8 +1,9 @@
 {
   "schemaVersion": 1,
   "timezone": "Asia/Kolkata",
-  "retainedDays": 28,
+  "retainedDays": 29,
   "dates": [
+    "2026-12-03",
     "2026-12-02",
     "2026-12-01",
     "2026-11-30",

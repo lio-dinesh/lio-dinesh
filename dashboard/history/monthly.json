@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Asia/Kolkata",
-  "generatedFor": "2026-12-02",
+  "generatedFor": "2026-12-03",
   "months": [
     {
       "month": "2026-11",
@@ -130,11 +130,11 @@
         {
           "id": "monkeytype",
           "label": "MONKEYTYPE",
-          "totalActivity": 69,
-          "activeDays": 2,
-          "observedDays": 2,
-          "availableDays": 2,
-          "latestCurrentStreak": 3,
+          "totalActivity": 102,
+          "activeDays": 3,
+          "observedDays": 3,
+          "availableDays": 3,
+          "latestCurrentStreak": 4,
           "latestLongestStreak": 25,
           "latestMetrics": [
             {
@@ -147,28 +147,28 @@
             },
             {
               "label": "TESTS DONE",
-              "value": "2438"
+              "value": "2471"
             },
             {
               "label": "TYPING TIME",
-              "value": "23h"
+              "value": "24h"
             }
           ],
-          "lastActivityDate": "2026-12-02"
+          "lastActivityDate": "2026-12-03"
         },
         {
           "id": "leetcode",
           "label": "LEETCODE",
-          "totalActivity": 6,
-          "activeDays": 1,
-          "observedDays": 2,
-          "availableDays": 2,
+          "totalActivity": 11,
+          "activeDays": 2,
+          "observedDays": 3,
+          "availableDays": 3,
           "latestCurrentStreak": 15,
           "latestLongestStreak": 15,
           "latestMetrics": [
             {
               "label": "SOLVED",
-              "value": "80"
+              "value": "85"
             },
             {
               "label": "EASY",
@@ -176,22 +176,22 @@
             },
             {
               "label": "MEDIUM",
-              "value": "37"
+              "value": "39"
             },
             {
               "label": "HARD",
-              "value": "17"
+              "value": "20"
             }
           ],
-          "lastActivityDate": "2026-12-01"
+          "lastActivityDate": "2026-12-03"
         },
         {
           "id": "codechef",
           "label": "CODECHEF",
           "totalActivity": 0,
           "activeDays": 0,
-          "observedDays": 2,
-          "availableDays": 2,
+          "observedDays": 3,
+          "availableDays": 3,
           "latestCurrentStreak": 0,
           "latestLongestStreak": 14,
           "latestMetrics": [
@@ -217,20 +217,20 @@
         {
           "id": "github",
           "label": "GITHUB",
-          "totalActivity": 18,
-          "activeDays": 1,
-          "observedDays": 2,
-          "availableDays": 2,
-          "latestCurrentStreak": 2,
+          "totalActivity": 47,
+          "activeDays": 2,
+          "observedDays": 3,
+          "availableDays": 3,
+          "latestCurrentStreak": 4,
           "latestLongestStreak": 18,
           "latestMetrics": [
             {
               "label": "CONTRIBUTIONS · 12M",
-              "value": "935"
+              "value": "986"
             },
             {
               "label": "ACTIVE DAYS · 13W",
-              "value": "54"
+              "value": "56"
             },
             {
               "label": "PEAK DAY · 13W",
@@ -238,10 +238,10 @@
             },
             {
               "label": "AVG / ACTIVE DAY",
-              "value": "15.8"
+              "value": "16.2"
             }
           ],
-          "lastActivityDate": "2026-12-01"
+          "lastActivityDate": "2026-12-03"
         }
       ]
     }
