@@ -130,11 +130,11 @@
         {
           "id": "monkeytype",
           "label": "MONKEYTYPE",
-          "totalActivity": 102,
-          "activeDays": 3,
+          "totalActivity": 108,
+          "activeDays": 4,
           "observedDays": 6,
           "availableDays": 6,
-          "latestCurrentStreak": 1,
+          "latestCurrentStreak": 2,
           "latestLongestStreak": 25,
           "latestMetrics": [
             {
@@ -147,20 +147,20 @@
             },
             {
               "label": "TESTS DONE",
-              "value": "2480"
+              "value": "2486"
             },
             {
               "label": "TYPING TIME",
               "value": "24h"
             }
           ],
-          "lastActivityDate": "2026-12-03"
+          "lastActivityDate": "2026-12-06"
         },
         {
           "id": "leetcode",
           "label": "LEETCODE",
-          "totalActivity": 11,
-          "activeDays": 2,
+          "totalActivity": 14,
+          "activeDays": 3,
           "observedDays": 6,
           "availableDays": 6,
           "latestCurrentStreak": 15,
@@ -168,7 +168,7 @@
           "latestMetrics": [
             {
               "label": "SOLVED",
-              "value": "87"
+              "value": "88"
             },
             {
               "label": "EASY",
@@ -180,10 +180,10 @@
             },
             {
               "label": "HARD",
-              "value": "20"
+              "value": "21"
             }
           ],
-          "lastActivityDate": "2026-12-03"
+          "lastActivityDate": "2026-12-06"
         },
         {
           "id": "codechef",
@@ -217,20 +217,20 @@
         {
           "id": "github",
           "label": "GITHUB",
-          "totalActivity": 47,
-          "activeDays": 2,
+          "totalActivity": 65,
+          "activeDays": 3,
           "observedDays": 6,
           "availableDays": 6,
-          "latestCurrentStreak": 1,
+          "latestCurrentStreak": 2,
           "latestLongestStreak": 18,
           "latestMetrics": [
             {
               "label": "CONTRIBUTIONS · 12M",
-              "value": "1010"
+              "value": "1028"
             },
             {
               "label": "ACTIVE DAYS · 13W",
-              "value": "57"
+              "value": "58"
             },
             {
               "label": "PEAK DAY · 13W",
@@ -241,7 +241,7 @@
               "value": "16.3"
             }
           ],
-          "lastActivityDate": "2026-12-03"
+          "lastActivityDate": "2026-12-06"
         }
       ]
     }
