@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Asia/Kolkata",
-  "generatedFor": "2026-12-06",
+  "generatedFor": "2026-12-07",
   "months": [
     {
       "month": "2026-11",
@@ -132,8 +132,8 @@
           "label": "MONKEYTYPE",
           "totalActivity": 108,
           "activeDays": 4,
-          "observedDays": 6,
-          "availableDays": 6,
+          "observedDays": 7,
+          "availableDays": 7,
           "latestCurrentStreak": 2,
           "latestLongestStreak": 25,
           "latestMetrics": [
@@ -147,7 +147,7 @@
             },
             {
               "label": "TESTS DONE",
-              "value": "2486"
+              "value": "2488"
             },
             {
               "label": "TYPING TIME",
@@ -161,8 +161,8 @@
           "label": "LEETCODE",
           "totalActivity": 14,
           "activeDays": 3,
-          "observedDays": 6,
-          "availableDays": 6,
+          "observedDays": 7,
+          "availableDays": 7,
           "latestCurrentStreak": 15,
           "latestLongestStreak": 15,
           "latestMetrics": [
@@ -190,8 +190,8 @@
           "label": "CODECHEF",
           "totalActivity": 0,
           "activeDays": 0,
-          "observedDays": 6,
-          "availableDays": 6,
+          "observedDays": 7,
+          "availableDays": 7,
           "latestCurrentStreak": 0,
           "latestLongestStreak": 14,
           "latestMetrics": [
@@ -219,14 +219,14 @@
           "label": "GITHUB",
           "totalActivity": 65,
           "activeDays": 3,
-          "observedDays": 6,
-          "availableDays": 6,
+          "observedDays": 7,
+          "availableDays": 7,
           "latestCurrentStreak": 2,
           "latestLongestStreak": 18,
           "latestMetrics": [
             {
               "label": "CONTRIBUTIONS · 12M",
-              "value": "1028"
+              "value": "1030"
             },
             {
               "label": "ACTIVE DAYS · 13W",
@@ -238,7 +238,7 @@
             },
             {
               "label": "AVG / ACTIVE DAY",
-              "value": "16.3"
+              "value": "16.4"
             }
           ],
           "lastActivityDate": "2026-12-06"
