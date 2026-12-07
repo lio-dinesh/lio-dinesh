@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Asia/Kolkata",
-  "generatedFor": "2026-12-07",
+  "generatedFor": "2026-12-08",
   "months": [
     {
       "month": "2026-11",
@@ -132,8 +132,8 @@
           "label": "MONKEYTYPE",
           "totalActivity": 108,
           "activeDays": 4,
-          "observedDays": 7,
-          "availableDays": 7,
+          "observedDays": 8,
+          "availableDays": 8,
           "latestCurrentStreak": 2,
           "latestLongestStreak": 25,
           "latestMetrics": [
@@ -161,22 +161,22 @@
           "label": "LEETCODE",
           "totalActivity": 14,
           "activeDays": 3,
-          "observedDays": 7,
-          "availableDays": 7,
+          "observedDays": 8,
+          "availableDays": 8,
           "latestCurrentStreak": 15,
           "latestLongestStreak": 15,
           "latestMetrics": [
             {
               "label": "SOLVED",
-              "value": "88"
+              "value": "90"
             },
             {
               "label": "EASY",
-              "value": "26"
+              "value": "27"
             },
             {
               "label": "MEDIUM",
-              "value": "41"
+              "value": "42"
             },
             {
               "label": "HARD",
@@ -190,8 +190,8 @@
           "label": "CODECHEF",
           "totalActivity": 0,
           "activeDays": 0,
-          "observedDays": 7,
-          "availableDays": 7,
+          "observedDays": 8,
+          "availableDays": 8,
           "latestCurrentStreak": 0,
           "latestLongestStreak": 14,
           "latestMetrics": [
@@ -219,18 +219,18 @@
           "label": "GITHUB",
           "totalActivity": 65,
           "activeDays": 3,
-          "observedDays": 7,
-          "availableDays": 7,
-          "latestCurrentStreak": 2,
+          "observedDays": 8,
+          "availableDays": 8,
+          "latestCurrentStreak": 3,
           "latestLongestStreak": 18,
           "latestMetrics": [
             {
               "label": "CONTRIBUTIONS · 12M",
-              "value": "1030"
+              "value": "1060"
             },
             {
               "label": "ACTIVE DAYS · 13W",
-              "value": "58"
+              "value": "59"
             },
             {
               "label": "PEAK DAY · 13W",
@@ -238,7 +238,7 @@
             },
             {
               "label": "AVG / ACTIVE DAY",
-              "value": "16.4"
+              "value": "16.6"
             }
           ],
           "lastActivityDate": "2026-12-06"
