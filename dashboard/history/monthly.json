@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Asia/Kolkata",
-  "generatedFor": "2026-12-08",
+  "generatedFor": "2026-12-09",
   "months": [
     {
       "month": "2026-11",
@@ -132,8 +132,8 @@
           "label": "MONKEYTYPE",
           "totalActivity": 118,
           "activeDays": 5,
-          "observedDays": 8,
-          "availableDays": 8,
+          "observedDays": 9,
+          "availableDays": 9,
           "latestCurrentStreak": 1,
           "latestLongestStreak": 25,
           "latestMetrics": [
@@ -147,7 +147,7 @@
             },
             {
               "label": "TESTS DONE",
-              "value": "2498"
+              "value": "2499"
             },
             {
               "label": "TYPING TIME",
@@ -161,8 +161,8 @@
           "label": "LEETCODE",
           "totalActivity": 16,
           "activeDays": 4,
-          "observedDays": 8,
-          "availableDays": 8,
+          "observedDays": 9,
+          "availableDays": 9,
           "latestCurrentStreak": 15,
           "latestLongestStreak": 15,
           "latestMetrics": [
@@ -190,8 +190,8 @@
           "label": "CODECHEF",
           "totalActivity": 0,
           "activeDays": 0,
-          "observedDays": 8,
-          "availableDays": 8,
+          "observedDays": 9,
+          "availableDays": 9,
           "latestCurrentStreak": 0,
           "latestLongestStreak": 14,
           "latestMetrics": [
@@ -219,8 +219,8 @@
           "label": "GITHUB",
           "totalActivity": 72,
           "activeDays": 4,
-          "observedDays": 8,
-          "availableDays": 8,
+          "observedDays": 9,
+          "availableDays": 9,
           "latestCurrentStreak": 4,
           "latestLongestStreak": 18,
           "latestMetrics": [
