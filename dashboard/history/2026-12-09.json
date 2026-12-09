@@ -9,10 +9,10 @@
       "handle": "lio_dinesh",
       "status": "PUBLIC PROFILE",
       "activityAvailable": true,
-      "activityCount": 0,
-      "currentStreak": 1,
+      "activityCount": 8,
+      "currentStreak": 2,
       "longestStreak": 25,
-      "lastActiveDate": "2026-12-08",
+      "lastActiveDate": "2026-12-09",
       "metrics": [
         {
           "label": "BEST WPM",
@@ -24,7 +24,7 @@
         },
         {
           "label": "TESTS DONE",
-          "value": "2499"
+          "value": "2507"
         },
         {
           "label": "TYPING TIME",
@@ -38,14 +38,14 @@
       "handle": "410725148010",
       "status": "PUBLIC CALENDAR",
       "activityAvailable": true,
-      "activityCount": 0,
+      "activityCount": 2,
       "currentStreak": 15,
       "longestStreak": 15,
-      "lastActiveDate": "2026-12-08",
+      "lastActiveDate": "2026-12-09",
       "metrics": [
         {
           "label": "SOLVED",
-          "value": "91"
+          "value": "92"
         },
         {
           "label": "EASY",
@@ -57,7 +57,7 @@
         },
         {
           "label": "HARD",
-          "value": "21"
+          "value": "22"
         }
       ]
     },

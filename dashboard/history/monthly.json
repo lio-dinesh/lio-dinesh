@@ -130,11 +130,11 @@
         {
           "id": "monkeytype",
           "label": "MONKEYTYPE",
-          "totalActivity": 118,
-          "activeDays": 5,
+          "totalActivity": 126,
+          "activeDays": 6,
           "observedDays": 9,
           "availableDays": 9,
-          "latestCurrentStreak": 1,
+          "latestCurrentStreak": 2,
           "latestLongestStreak": 25,
           "latestMetrics": [
             {
@@ -147,20 +147,20 @@
             },
             {
               "label": "TESTS DONE",
-              "value": "2499"
+              "value": "2507"
             },
             {
               "label": "TYPING TIME",
               "value": "24h"
             }
           ],
-          "lastActivityDate": "2026-12-08"
+          "lastActivityDate": "2026-12-09"
         },
         {
           "id": "leetcode",
           "label": "LEETCODE",
-          "totalActivity": 16,
-          "activeDays": 4,
+          "totalActivity": 18,
+          "activeDays": 5,
           "observedDays": 9,
           "availableDays": 9,
           "latestCurrentStreak": 15,
@@ -168,7 +168,7 @@
           "latestMetrics": [
             {
               "label": "SOLVED",
-              "value": "91"
+              "value": "92"
             },
             {
               "label": "EASY",
@@ -180,10 +180,10 @@
             },
             {
               "label": "HARD",
-              "value": "21"
+              "value": "22"
             }
           ],
-          "lastActivityDate": "2026-12-08"
+          "lastActivityDate": "2026-12-09"
         },
         {
           "id": "codechef",
