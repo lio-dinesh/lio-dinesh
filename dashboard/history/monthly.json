@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Asia/Kolkata",
-  "generatedFor": "2026-12-09",
+  "generatedFor": "2026-12-10",
   "months": [
     {
       "month": "2026-11",
@@ -132,8 +132,8 @@
           "label": "MONKEYTYPE",
           "totalActivity": 126,
           "activeDays": 6,
-          "observedDays": 9,
-          "availableDays": 9,
+          "observedDays": 10,
+          "availableDays": 10,
           "latestCurrentStreak": 2,
           "latestLongestStreak": 25,
           "latestMetrics": [
@@ -147,7 +147,7 @@
             },
             {
               "label": "TESTS DONE",
-              "value": "2507"
+              "value": "2534"
             },
             {
               "label": "TYPING TIME",
@@ -161,14 +161,14 @@
           "label": "LEETCODE",
           "totalActivity": 18,
           "activeDays": 5,
-          "observedDays": 9,
-          "availableDays": 9,
+          "observedDays": 10,
+          "availableDays": 10,
           "latestCurrentStreak": 15,
           "latestLongestStreak": 15,
           "latestMetrics": [
             {
               "label": "SOLVED",
-              "value": "92"
+              "value": "94"
             },
             {
               "label": "EASY",
@@ -176,7 +176,7 @@
             },
             {
               "label": "MEDIUM",
-              "value": "43"
+              "value": "45"
             },
             {
               "label": "HARD",
@@ -190,8 +190,8 @@
           "label": "CODECHEF",
           "totalActivity": 0,
           "activeDays": 0,
-          "observedDays": 9,
-          "availableDays": 9,
+          "observedDays": 10,
+          "availableDays": 10,
           "latestCurrentStreak": 0,
           "latestLongestStreak": 14,
           "latestMetrics": [
@@ -219,18 +219,18 @@
           "label": "GITHUB",
           "totalActivity": 72,
           "activeDays": 4,
-          "observedDays": 9,
-          "availableDays": 9,
-          "latestCurrentStreak": 4,
+          "observedDays": 10,
+          "availableDays": 10,
+          "latestCurrentStreak": 5,
           "latestLongestStreak": 18,
           "latestMetrics": [
             {
               "label": "CONTRIBUTIONS · 12M",
-              "value": "1071"
+              "value": "1094"
             },
             {
               "label": "ACTIVE DAYS · 13W",
-              "value": "60"
+              "value": "61"
             },
             {
               "label": "PEAK DAY · 13W",
@@ -238,7 +238,7 @@
             },
             {
               "label": "AVG / ACTIVE DAY",
-              "value": "16.4"
+              "value": "16.5"
             }
           ],
           "lastActivityDate": "2026-12-08"
