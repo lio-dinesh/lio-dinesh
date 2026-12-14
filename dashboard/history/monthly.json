@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Asia/Kolkata",
-  "generatedFor": "2026-12-13",
+  "generatedFor": "2026-12-14",
   "months": [
     {
       "month": "2026-11",
@@ -130,10 +130,10 @@
         {
           "id": "monkeytype",
           "label": "MONKEYTYPE",
-          "totalActivity": 126,
-          "activeDays": 6,
-          "observedDays": 13,
-          "availableDays": 13,
+          "totalActivity": 167,
+          "activeDays": 7,
+          "observedDays": 14,
+          "availableDays": 14,
           "latestCurrentStreak": 2,
           "latestLongestStreak": 25,
           "latestMetrics": [
@@ -147,32 +147,32 @@
             },
             {
               "label": "TESTS DONE",
-              "value": "2534"
+              "value": "2576"
             },
             {
               "label": "TYPING TIME",
               "value": "24h"
             }
           ],
-          "lastActivityDate": "2026-12-09"
+          "lastActivityDate": "2026-12-14"
         },
         {
           "id": "leetcode",
           "label": "LEETCODE",
           "totalActivity": 18,
           "activeDays": 5,
-          "observedDays": 13,
-          "availableDays": 13,
+          "observedDays": 14,
+          "availableDays": 14,
           "latestCurrentStreak": 15,
           "latestLongestStreak": 15,
           "latestMetrics": [
             {
               "label": "SOLVED",
-              "value": "94"
+              "value": "95"
             },
             {
               "label": "EASY",
-              "value": "27"
+              "value": "28"
             },
             {
               "label": "MEDIUM",
@@ -190,8 +190,8 @@
           "label": "CODECHEF",
           "totalActivity": 0,
           "activeDays": 0,
-          "observedDays": 13,
-          "availableDays": 13,
+          "observedDays": 14,
+          "availableDays": 14,
           "latestCurrentStreak": 0,
           "latestLongestStreak": 14,
           "latestMetrics": [
@@ -217,20 +217,20 @@
         {
           "id": "github",
           "label": "GITHUB",
-          "totalActivity": 72,
-          "activeDays": 4,
-          "observedDays": 13,
-          "availableDays": 13,
-          "latestCurrentStreak": 0,
+          "totalActivity": 76,
+          "activeDays": 5,
+          "observedDays": 14,
+          "availableDays": 14,
+          "latestCurrentStreak": 2,
           "latestLongestStreak": 18,
           "latestMetrics": [
             {
               "label": "CONTRIBUTIONS · 12M",
-              "value": "1094"
+              "value": "1119"
             },
             {
               "label": "ACTIVE DAYS · 13W",
-              "value": "61"
+              "value": "63"
             },
             {
               "label": "PEAK DAY · 13W",
@@ -238,10 +238,10 @@
             },
             {
               "label": "AVG / ACTIVE DAY",
-              "value": "16.5"
+              "value": "16.4"
             }
           ],
-          "lastActivityDate": "2026-12-08"
+          "lastActivityDate": "2026-12-14"
         }
       ]
     }
