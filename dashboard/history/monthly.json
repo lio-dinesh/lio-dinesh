@@ -130,8 +130,8 @@
         {
           "id": "monkeytype",
           "label": "MONKEYTYPE",
-          "totalActivity": 187,
-          "activeDays": 8,
+          "totalActivity": 205,
+          "activeDays": 9,
           "observedDays": 19,
           "availableDays": 19,
           "latestCurrentStreak": 1,
@@ -147,14 +147,14 @@
             },
             {
               "label": "TESTS DONE",
-              "value": "2596"
+              "value": "2614"
             },
             {
               "label": "TYPING TIME",
               "value": "24h"
             }
           ],
-          "lastActivityDate": "2026-12-16"
+          "lastActivityDate": "2026-12-19"
         },
         {
           "id": "leetcode",
