@@ -159,8 +159,8 @@
         {
           "id": "leetcode",
           "label": "LEETCODE",
-          "totalActivity": 24,
-          "activeDays": 6,
+          "totalActivity": 26,
+          "activeDays": 7,
           "observedDays": 22,
           "availableDays": 22,
           "latestCurrentStreak": 15,
@@ -168,11 +168,11 @@
           "latestMetrics": [
             {
               "label": "SOLVED",
-              "value": "96"
+              "value": "97"
             },
             {
               "label": "EASY",
-              "value": "28"
+              "value": "29"
             },
             {
               "label": "MEDIUM",
@@ -183,7 +183,7 @@
               "value": "22"
             }
           ],
-          "lastActivityDate": "2026-12-16"
+          "lastActivityDate": "2026-12-22"
         },
         {
           "id": "codechef",
@@ -217,20 +217,20 @@
         {
           "id": "github",
           "label": "GITHUB",
-          "totalActivity": 101,
-          "activeDays": 6,
+          "totalActivity": 109,
+          "activeDays": 7,
           "observedDays": 22,
           "availableDays": 22,
-          "latestCurrentStreak": 0,
+          "latestCurrentStreak": 1,
           "latestLongestStreak": 18,
           "latestMetrics": [
             {
               "label": "CONTRIBUTIONS · 12M",
-              "value": "1144"
+              "value": "1152"
             },
             {
               "label": "ACTIVE DAYS · 13W",
-              "value": "60"
+              "value": "61"
             },
             {
               "label": "PEAK DAY · 13W",
@@ -238,10 +238,10 @@
             },
             {
               "label": "AVG / ACTIVE DAY",
-              "value": "17.1"
+              "value": "17.0"
             }
           ],
-          "lastActivityDate": "2026-12-16"
+          "lastActivityDate": "2026-12-22"
         }
       ]
     }
