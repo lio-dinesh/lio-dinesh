@@ -130,7 +130,7 @@
         {
           "id": "monkeytype",
           "label": "MONKEYTYPE",
-          "totalActivity": 222,
+          "totalActivity": 227,
           "activeDays": 10,
           "observedDays": 23,
           "availableDays": 23,
@@ -147,7 +147,7 @@
             },
             {
               "label": "TESTS DONE",
-              "value": "2631"
+              "value": "2636"
             },
             {
               "label": "TYPING TIME",
@@ -159,8 +159,8 @@
         {
           "id": "leetcode",
           "label": "LEETCODE",
-          "totalActivity": 26,
-          "activeDays": 7,
+          "totalActivity": 44,
+          "activeDays": 8,
           "observedDays": 23,
           "availableDays": 23,
           "latestCurrentStreak": 15,
@@ -168,22 +168,22 @@
           "latestMetrics": [
             {
               "label": "SOLVED",
-              "value": "97"
+              "value": "103"
             },
             {
               "label": "EASY",
-              "value": "29"
+              "value": "30"
             },
             {
               "label": "MEDIUM",
-              "value": "46"
+              "value": "49"
             },
             {
               "label": "HARD",
-              "value": "22"
+              "value": "24"
             }
           ],
-          "lastActivityDate": "2026-12-22"
+          "lastActivityDate": "2026-12-23"
         },
         {
           "id": "codechef",
@@ -217,20 +217,20 @@
         {
           "id": "github",
           "label": "GITHUB",
-          "totalActivity": 109,
-          "activeDays": 7,
+          "totalActivity": 163,
+          "activeDays": 8,
           "observedDays": 23,
           "availableDays": 23,
-          "latestCurrentStreak": 1,
+          "latestCurrentStreak": 2,
           "latestLongestStreak": 18,
           "latestMetrics": [
             {
               "label": "CONTRIBUTIONS · 12M",
-              "value": "1152"
+              "value": "1206"
             },
             {
               "label": "ACTIVE DAYS · 13W",
-              "value": "60"
+              "value": "61"
             },
             {
               "label": "PEAK DAY · 13W",
@@ -238,10 +238,10 @@
             },
             {
               "label": "AVG / ACTIVE DAY",
-              "value": "17.2"
+              "value": "17.8"
             }
           ],
-          "lastActivityDate": "2026-12-22"
+          "lastActivityDate": "2026-12-23"
         }
       ]
     }
