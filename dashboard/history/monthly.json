@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Asia/Kolkata",
-  "generatedFor": "2026-12-23",
+  "generatedFor": "2026-12-24",
   "months": [
     {
       "month": "2026-11",
@@ -132,8 +132,8 @@
           "label": "MONKEYTYPE",
           "totalActivity": 227,
           "activeDays": 10,
-          "observedDays": 23,
-          "availableDays": 23,
+          "observedDays": 24,
+          "availableDays": 24,
           "latestCurrentStreak": 1,
           "latestLongestStreak": 25,
           "latestMetrics": [
@@ -161,8 +161,8 @@
           "label": "LEETCODE",
           "totalActivity": 44,
           "activeDays": 8,
-          "observedDays": 23,
-          "availableDays": 23,
+          "observedDays": 24,
+          "availableDays": 24,
           "latestCurrentStreak": 15,
           "latestLongestStreak": 15,
           "latestMetrics": [
@@ -190,8 +190,8 @@
           "label": "CODECHEF",
           "totalActivity": 0,
           "activeDays": 0,
-          "observedDays": 23,
-          "availableDays": 23,
+          "observedDays": 24,
+          "availableDays": 24,
           "latestCurrentStreak": 0,
           "latestLongestStreak": 14,
           "latestMetrics": [
@@ -219,8 +219,8 @@
           "label": "GITHUB",
           "totalActivity": 163,
           "activeDays": 8,
-          "observedDays": 23,
-          "availableDays": 23,
+          "observedDays": 24,
+          "availableDays": 24,
           "latestCurrentStreak": 2,
           "latestLongestStreak": 18,
           "latestMetrics": [
@@ -230,7 +230,7 @@
             },
             {
               "label": "ACTIVE DAYS · 13W",
-              "value": "61"
+              "value": "60"
             },
             {
               "label": "PEAK DAY · 13W",
@@ -238,7 +238,7 @@
             },
             {
               "label": "AVG / ACTIVE DAY",
-              "value": "17.8"
+              "value": "18.1"
             }
           ],
           "lastActivityDate": "2026-12-23"
