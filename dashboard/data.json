@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "owner": "Dinesh G",
-  "generatedAt": "2026-12-26T18:19:03.121Z",
-  "generatedAtIST": "26 Dec 2026, 11:49:03 pm",
+  "generatedAt": "2026-12-26T22:06:01.805Z",
+  "generatedAtIST": "27 Dec 2026, 3:36:01 am",
   "timezone": "Asia/Kolkata",
-  "activityDate": "2026-12-26",
+  "activityDate": "2026-12-27",
   "refreshIntervalSeconds": 300,
   "platforms": [
     {
@@ -15,7 +15,7 @@
       "status": "PUBLIC PROFILE",
       "currentStreak": 4,
       "longestStreak": 25,
-      "activeDays": 70,
+      "activeDays": 69,
       "lastActiveDate": "2026-12-26",
       "activityAvailable": true,
       "note": "Official current and maximum streak from public profile",
@@ -38,10 +38,6 @@
         }
       ],
       "dailyActivity": [
-        {
-          "date": "2026-09-27",
-          "count": 2
-        },
         {
           "date": "2026-09-28",
           "count": 2
@@ -401,6 +397,10 @@
         {
           "date": "2026-12-26",
           "count": 1
+        },
+        {
+          "date": "2026-12-27",
+          "count": 0
         }
       ]
     },
@@ -435,10 +435,6 @@
         }
       ],
       "dailyActivity": [
-        {
-          "date": "2026-09-27",
-          "count": 0
-        },
         {
           "date": "2026-09-28",
           "count": 0
@@ -798,6 +794,10 @@
         {
           "date": "2026-12-26",
           "count": 0
+        },
+        {
+          "date": "2026-12-27",
+          "count": 0
         }
       ]
     },
@@ -832,10 +832,6 @@
         }
       ],
       "dailyActivity": [
-        {
-          "date": "2026-09-27",
-          "count": 0
-        },
         {
           "date": "2026-09-28",
           "count": 0
@@ -1195,6 +1191,10 @@
         {
           "date": "2026-12-26",
           "count": 0
+        },
+        {
+          "date": "2026-12-27",
+          "count": 0
         }
       ]
     },
@@ -1204,7 +1204,7 @@
       "handle": "lio-dinesh",
       "url": "https://github.com/lio-dinesh",
       "status": "GITHUB GRAPHQL",
-      "currentStreak": 4,
+      "currentStreak": 0,
       "longestStreak": 18,
       "activeDays": 61,
       "lastActiveDate": "2026-12-25",
@@ -1229,10 +1229,6 @@
         }
       ],
       "dailyActivity": [
-        {
-          "date": "2026-09-27",
-          "count": 0
-        },
         {
           "date": "2026-09-28",
           "count": 0
@@ -1591,6 +1587,10 @@
         },
         {
           "date": "2026-12-26",
+          "count": 0
+        },
+        {
+          "date": "2026-12-27",
           "count": 0
         }
       ]
