@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Asia/Kolkata",
-  "generatedFor": "2026-12-30",
+  "generatedFor": "2026-12-31",
   "months": [
     {
       "month": "2026-11",
@@ -132,8 +132,8 @@
           "label": "MONKEYTYPE",
           "totalActivity": 234,
           "activeDays": 14,
-          "observedDays": 30,
-          "availableDays": 30,
+          "observedDays": 31,
+          "availableDays": 31,
           "latestCurrentStreak": 3,
           "latestLongestStreak": 25,
           "latestMetrics": [
@@ -161,14 +161,14 @@
           "label": "LEETCODE",
           "totalActivity": 78,
           "activeDays": 11,
-          "observedDays": 30,
-          "availableDays": 30,
+          "observedDays": 31,
+          "availableDays": 31,
           "latestCurrentStreak": 15,
           "latestLongestStreak": 15,
           "latestMetrics": [
             {
               "label": "SOLVED",
-              "value": "116"
+              "value": "119"
             },
             {
               "label": "EASY",
@@ -176,11 +176,11 @@
             },
             {
               "label": "MEDIUM",
-              "value": "57"
+              "value": "59"
             },
             {
               "label": "HARD",
-              "value": "26"
+              "value": "27"
             }
           ],
           "lastActivityDate": "2026-12-30"
@@ -190,8 +190,8 @@
           "label": "CODECHEF",
           "totalActivity": 0,
           "activeDays": 0,
-          "observedDays": 30,
-          "availableDays": 30,
+          "observedDays": 31,
+          "availableDays": 31,
           "latestCurrentStreak": 0,
           "latestLongestStreak": 14,
           "latestMetrics": [
@@ -219,14 +219,14 @@
           "label": "GITHUB",
           "totalActivity": 251,
           "activeDays": 11,
-          "observedDays": 30,
-          "availableDays": 30,
+          "observedDays": 31,
+          "availableDays": 31,
           "latestCurrentStreak": 1,
           "latestLongestStreak": 18,
           "latestMetrics": [
             {
               "label": "CONTRIBUTIONS · 12M",
-              "value": "1306"
+              "value": "1330"
             },
             {
               "label": "ACTIVE DAYS · 13W",
@@ -238,7 +238,7 @@
             },
             {
               "label": "AVG / ACTIVE DAY",
-              "value": "18.7"
+              "value": "19.1"
             }
           ],
           "lastActivityDate": "2026-12-30"
