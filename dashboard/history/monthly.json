@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "timezone": "Asia/Kolkata",
-  "generatedFor": "2026-12-31",
+  "generatedFor": "2027-01-01",
   "months": [
     {
       "month": "2026-11",
@@ -242,6 +242,127 @@
             }
           ],
           "lastActivityDate": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "month": "2027-01",
+      "platforms": [
+        {
+          "id": "monkeytype",
+          "label": "MONKEYTYPE",
+          "totalActivity": 0,
+          "activeDays": 0,
+          "observedDays": 1,
+          "availableDays": 1,
+          "latestCurrentStreak": 4,
+          "latestLongestStreak": 25,
+          "latestMetrics": [
+            {
+              "label": "BEST WPM",
+              "value": "66"
+            },
+            {
+              "label": "ACCURACY",
+              "value": "93%"
+            },
+            {
+              "label": "TESTS DONE",
+              "value": "2648"
+            },
+            {
+              "label": "TYPING TIME",
+              "value": "25h"
+            }
+          ],
+          "lastActivityDate": null
+        },
+        {
+          "id": "leetcode",
+          "label": "LEETCODE",
+          "totalActivity": 0,
+          "activeDays": 0,
+          "observedDays": 1,
+          "availableDays": 1,
+          "latestCurrentStreak": 0,
+          "latestLongestStreak": 15,
+          "latestMetrics": [
+            {
+              "label": "SOLVED",
+              "value": "119"
+            },
+            {
+              "label": "EASY",
+              "value": "33"
+            },
+            {
+              "label": "MEDIUM",
+              "value": "59"
+            },
+            {
+              "label": "HARD",
+              "value": "27"
+            }
+          ],
+          "lastActivityDate": null
+        },
+        {
+          "id": "codechef",
+          "label": "CODECHEF",
+          "totalActivity": 0,
+          "activeDays": 0,
+          "observedDays": 1,
+          "availableDays": 1,
+          "latestCurrentStreak": 0,
+          "latestLongestStreak": 14,
+          "latestMetrics": [
+            {
+              "label": "SOLVED",
+              "value": "1732"
+            },
+            {
+              "label": "STARS",
+              "value": "unrated"
+            },
+            {
+              "label": "ACTIVE DAYS",
+              "value": "129"
+            },
+            {
+              "label": "CONTESTS",
+              "value": "0"
+            }
+          ],
+          "lastActivityDate": null
+        },
+        {
+          "id": "github",
+          "label": "GITHUB",
+          "totalActivity": 0,
+          "activeDays": 0,
+          "observedDays": 1,
+          "availableDays": 1,
+          "latestCurrentStreak": 0,
+          "latestLongestStreak": 18,
+          "latestMetrics": [
+            {
+              "label": "CONTRIBUTIONS · 12M",
+              "value": "1330"
+            },
+            {
+              "label": "ACTIVE DAYS · 13W",
+              "value": "63"
+            },
+            {
+              "label": "PEAK DAY · 13W",
+              "value": "76"
+            },
+            {
+              "label": "AVG / ACTIVE DAY",
+              "value": "19.1"
+            }
+          ],
+          "lastActivityDate": null
         }
       ]
     }
