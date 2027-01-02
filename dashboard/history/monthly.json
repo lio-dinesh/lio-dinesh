@@ -251,11 +251,11 @@
         {
           "id": "monkeytype",
           "label": "MONKEYTYPE",
-          "totalActivity": 1,
-          "activeDays": 1,
+          "totalActivity": 6,
+          "activeDays": 2,
           "observedDays": 2,
           "availableDays": 2,
-          "latestCurrentStreak": 5,
+          "latestCurrentStreak": 6,
           "latestLongestStreak": 25,
           "latestMetrics": [
             {
@@ -268,43 +268,43 @@
             },
             {
               "label": "TESTS DONE",
-              "value": "2649"
+              "value": "2654"
             },
             {
               "label": "TYPING TIME",
               "value": "25h"
             }
           ],
-          "lastActivityDate": "2027-01-01"
+          "lastActivityDate": "2027-01-02"
         },
         {
           "id": "leetcode",
           "label": "LEETCODE",
-          "totalActivity": 8,
-          "activeDays": 1,
+          "totalActivity": 20,
+          "activeDays": 2,
           "observedDays": 2,
           "availableDays": 2,
-          "latestCurrentStreak": 1,
+          "latestCurrentStreak": 2,
           "latestLongestStreak": 15,
           "latestMetrics": [
             {
               "label": "SOLVED",
-              "value": "121"
+              "value": "126"
             },
             {
               "label": "EASY",
-              "value": "34"
+              "value": "36"
             },
             {
               "label": "MEDIUM",
-              "value": "60"
+              "value": "62"
             },
             {
               "label": "HARD",
-              "value": "27"
+              "value": "28"
             }
           ],
-          "lastActivityDate": "2027-01-01"
+          "lastActivityDate": "2027-01-02"
         },
         {
           "id": "codechef",
@@ -338,20 +338,20 @@
         {
           "id": "github",
           "label": "GITHUB",
-          "totalActivity": 18,
-          "activeDays": 1,
+          "totalActivity": 51,
+          "activeDays": 2,
           "observedDays": 2,
           "availableDays": 2,
-          "latestCurrentStreak": 1,
+          "latestCurrentStreak": 2,
           "latestLongestStreak": 18,
           "latestMetrics": [
             {
               "label": "CONTRIBUTIONS · 12M",
-              "value": "1348"
+              "value": "1381"
             },
             {
               "label": "ACTIVE DAYS · 13W",
-              "value": "64"
+              "value": "65"
             },
             {
               "label": "PEAK DAY · 13W",
@@ -359,10 +359,10 @@
             },
             {
               "label": "AVG / ACTIVE DAY",
-              "value": "19.1"
+              "value": "19.3"
             }
           ],
-          "lastActivityDate": "2027-01-01"
+          "lastActivityDate": "2027-01-02"
         }
       ]
     }
